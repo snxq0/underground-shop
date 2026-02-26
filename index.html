@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Underground Shop</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    border-bottom:1px solid #222;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    opacity:0.8;
+}
+
+nav a:hover{
+    opacity:1;
+}
+
+.hero{
+    height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero img{
+    width:220px;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:48px;
+    letter-spacing:3px;
+}
+
+.hero p{
+    margin-top:10px;
+    opacity:0.7;
+}
+
+.btn{
+    margin-top:25px;
+    padding:12px 28px;
+    border:1px solid white;
+    background:none;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+    color:black;
+}
+
+.section{
+    padding:60px 40px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#141414;
+    padding:20px;
+    border:1px solid #222;
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin-top:10px;
+}
+
+.card p{
+    opacity:0.7;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #222;
+    opacity:0.6;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">UNDERGROUND SHOP</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Drops</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <!-- сюда вставьте ваш логотип -->
+    <img src="logo.jpg" alt="Underground Logo">
+
+    <h1>UNDERGROUND SHOP</h1>
+    <p>Streetwear • Sport Casual • Underground Style</p>
+    <button class="btn">Shop Drop</button>
+</section>
+
+<section class="section">
+    <h2 style="margin-bottom:20px;">Latest Drop</h2>
+
+    <div class="products">
+        <div class="card">
+            <img src="https://via.placeholder.com/300x400" alt="">
+            <h3>Oversize Hoodie</h3>
+            <p>€45</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x400" alt="">
+            <h3>Street Jacket</h3>
+            <p>€60</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x400" alt="">
+            <h3>Vintage Tee</h3>
+            <p>€25</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>About</h2>
+    <p style="opacity:0.7; margin-top:10px; max-width:600px;">
+        Underground Shop — curated streetwear and sport casual pieces.
+        Selected drops. Real style. No hype.
+    </p>
+</section>
+
+<footer>
+    © 2026 Underground Shop
+</footer>
+
+</body>
+</html>
